@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "PPN+3HE7czE=",
+  "success": true,
+  "projectFilePath": "D:\\Facultad de rodrigo\\ProyectoGym\\GymManager\\GymManager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Salome\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.119\\stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512",
+    "C:\\Users\\Salome\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512"
+  ],
+  "logs": []
+}
